@@ -82,7 +82,8 @@ public class TodosTest {
         todos.add(task1);
         todos.add(meeting);
 
+        Task[] expected = {task1, meeting};
         Task[] actual = todos.search("Купить");
-        Assertions.assertEquals(2, actual.length);
+        Assertions.assertArrayEquals(expected, actual);
     }
 }
